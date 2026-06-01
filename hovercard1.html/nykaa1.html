@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .right {
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .left {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .right>li,
+        a {
+            list-style: none;
+            text-decoration: none;
+            padding: 10px;
+            font-size: 20px;
+        }
+
+        .left>li {
+            list-style: none;
+            padding: 10px;
+            font-size: 20px;
+        }
+
+        .main {
+            display: flex;
+            justify-content: space-between;
+            background-color: pink;
+            height: 60px;
+        }
+
+        input {
+            height: 30px;
+            width: 200px;
+            margin-top: 10px;
+        }
+
+        .top {
+            display: flex;
+            list-style: none;
+            justify-content: space-evenly;
+            background-color: rgb(182, 70, 89);
+            height: 50px;
+
+        }
+
+        .top>li,
+        a {
+            padding: 10px;
+        }
+        
+
+        .drop:hover .dropdown {
+            display: block;
+            position: absolute;
+            top: 10px;
+        }
+
+        .dropdown>li,
+        a {
+            padding: 5px;
+            display: block;
+
+        }
+
+        .dropdown {
+            display: none;
+            background-color: rgb(222, 57, 134);
+
+        }
+
+
+        li>a:hover {
+            background-color: rgb(239, 7, 84);
+            color: black;
+
+        }
+
+        .mega>ul>li {
+            list-style: none;
+        }
+
+        .mega {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(246, 59, 212);
+            height: 260px;
+            width: 500px;
+            position: absolute;
+            top: 100%;
+            display: none;
+        }
+
+        .megadrop {
+            position: relative;
+        }
+
+        .megadrop:hover .mega {
+            display: flex;
+
+        }
+
+        .mega>ul>li {
+            padding: 10px;
+
+        }
+
+        .mega>ul>li,
+        a {
+            color: black;
+
+        }
+
+        .mega>ul:nth-child(odd) {
+            background-color: rgb(222, 16, 225);
+        }
+
+        .upper>ul>li {
+            list-style: none;
+        }
+
+        .upper {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(223, 39, 177);
+            position: absolute;
+            top: 100%;
+            display: none;
+
+        }
+
+        .upperup:hover .upper {
+            display: flex;
+        }
+
+        .upperup {
+            position: relative;
+        }
+
+        .upper>ul>li {
+            padding: 10px;
+        }
+
+        .upper>ul>li,
+        a {
+            color: black;
+        }
+
+        .upper>ul:nth-child(odd) {
+            background: rgb(150, 11, 129);
+        }
+
+        .down>ul>li {
+            list-style: none;
+        }
+
+        .down {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(170, 41, 144);
+            position: absolute;
+            top: 100%;
+            display: none;
+        }
+
+        .downer:hover .down {
+            display: flex;
+        }
+
+        .downer {
+            position: relative;
+        }
+
+        .down>ul>li {
+            padding: 10px;
+        }
+        .down>ul>li,a{
+            color: black;
+        }
+        .down>ul:nth-child(odd){
+            background-color: rgb(249, 48, 202);
+        }
+        .cls>ul>li{
+            list-style: none;
+        }
+        .cls{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: rgb(218, 40, 180);
+            top: 100%;
+            display: none;
+            position: absolute;
+        }
+        .clss:hover .cls{
+            display: flex;
+        }
+        .clss{
+            position: relative;
+        }
+        .cls>ul>li{
+            padding: 10px;
+        }
+        .cls>ul>li,a{
+            color: black;
+        }
+        .cls>ul:nth-child(odd){
+            background-color: rgb(231, 89, 231);
+        }
+    </style>
+</head>
+
+<body>
+    
+    <nav class="main">
+        <div>
+            <ul class="right">
+                <li><a href="">Categories</a> </li>
+                <li class="drop"><a href="">Luxe</a>
+                    <ul class="dropdown">
+                        <li><a href="">Foundation</a></li>
+                        <li><a href="">Primer</a></li>
+                        <li><a href="">Compact</a></li>
+                        <li><a href="">Loose Powder</a></li>
+                        <li><a href="">Bronzer</a></li>
+                        <li><a href="">Eye Shadow</a></li>
+                        <li><a href="">Eye Liner</a></li>
+                        <li><a href="">Blush</a></li>
+                        <li><a href="">Nail Paint</a></li>
+                        <li><a href="">Mascara</a></li>
+                    </ul>
+                </li>
+
+                <li class="megadrop"><a href="">Brands</a>
+                    <div class=" mega">
+                        <ul>
+                            <li><a href="">M.A.C</a></li>
+                            <li><a href="">Huda Beauty</a></li>
+                            <li><a href="">Sugar</a></li>
+                            <li><a href="">Lakme</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Maybelline</a></li>
+                            <li><a href="">Swiss Beauty</a></li>
+                            <li><a href="">Faces Cannada</a></li>
+                            <li><a href="">Glam</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Mars</a></li>
+                            <li><a href="">Saphora</a></li>
+                            <li><a href="">Zara</a></li>
+                            <li><a href="">Elle</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Blue Haeven</a></li>
+                            <li><a href="">Ebony</a></li>
+                            <li><a href="">NY bae</a></li>
+                            <li><a href="">Himalayan</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="upperup"><a href="">Nykaa Fashion</a>
+                    <div class="upper">
+                        <ul>
+                            <li><a href="">Indianwear</a></li>
+                            <li><a href="">Westernwear</a></li>
+                            <li><a href="">Footwear</a></li>
+                            <li><a href="">Sportswear</a></li>
+                            <li><a href="">Bags</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Headphones</a></li>
+                            <li><a href="">Speakers</a></li>
+                            <li><a href="">Watches</a></li>
+                            <li><a href="">Cables</a></li>
+                            <li><a href="">Air pods</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Decor</a></li>
+                            <li><a href="">Bedding</a></li>
+                            <li><a href="">Bath</a></li>
+                            <li><a href="">Storage</a></li>
+                            <li><a href="">Kitchen</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Puma</a></li>
+                            <li><a href="">Joker & Witch</a></li>
+                            <li><a href="">Lavie</a></li>
+                            <li><a href="">Jockey</a></li>
+                            <li><a href="">Priyaasi</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="downer"><a href="">Beauty Advice</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <ul class="left">
+                <input type="text">
+                <li>Vaishnavi</li>
+                <li>icon</li>
+            </ul>
+        </div>
+    </nav>
+    <div>
+        <ul class="top">
+            <li class="downer"><a href="">Makeup</a>
+                <div class="down">
+                    <ul>
+                        <li><a href="">Foundation</a></li>
+                        <li><a href="">Primer</a></li>
+                        <li><a href="">Compact</a></li>
+                        <li><a href="">Kajal</a></li>
+                        <li><a href="">Lipstick</a></li>
+                        <li><a href="">Eyeliner</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="">Mascara</a></li>
+                        <li><a href="">Eyebrow</a></li>
+                        <li><a href="">Highlighter</a></li>
+                        <li><a href="">Blush</a></li>
+                        <li><a href="">Bronzer</a></li>
+                        <li><a href="">Makeup fixer</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="">Nailpaint</a></li>
+                        <li><a href="">Conceler</a></li>
+                        <li><a href="">Lipliner</a></li>
+                        <li><a href="">Eye Shadow</a></li>
+                        <li><a href="">Lip gloss</a></li>
+                        <li><a href="">Nailpaint Remover</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="">Liquid Lipstick</a></li>
+                        <li><a href="">Lipstick Crayon</a></li>
+                        <li><a href="">Brush Set</a></li>
+                        <li><a href="">Lip tint</a></li>
+                        <li><a href="">Cheek Tint</a></li>
+                        <li><a href="">Contour</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li class="clss"><a href="">Skin</a>
+            <div class="cls">
+                <ul>
+                    <li><a href="">Face Wash</a></li>
+                    <li><a href="">Moisterizer</a></li>
+                    <li><a href="">Toner</a></li>
+                    <li><a href="">Serum</a></li>
+                    
+                </ul>
+                <ul>
+                    <li><a href="">Facial Oils</a></li>
+                    <li><a href="">Day Cream</a></li>
+                    <li><a href="">Night Cream</a></li>
+                    <li><a href="">Hydrating Cream</a></li>
+                    
+                </ul>
+                <ul>
+                    <li><a href="">Face Srub</a></li>
+                    <li><a href="">Face Pack</a></li>
+                    <li><a href="">Mask</a></li>
+                    <li><a href="">Vitamin C</a></li>
+                    
+                </ul>
+            </div>
+            </li>
+            <li><a href="">Hair</a></li>
+            <li><a href="">Appliances</a></li>
+            <li><a href="">Bath & Body</a></li>
+            <li><a href="">Mom & Baby</a></li>
+            <li><a href="">Men</a></li>
+            <li><a href="">Fragrances</a></li>
+            <li><a href="">Natural</a></li>
+        </ul>
+    </div>
+</body>
+
+</html>

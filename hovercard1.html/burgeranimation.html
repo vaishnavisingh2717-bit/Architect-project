@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .class{
+            display: flex;
+            justify-content: center;
+            background-color: rgba(40, 208, 25, 0.359);
+            height: 100vh;
+            width: 100%;
+        }
+        img{
+            animation-duration: 15s;
+            animation-iteration-count: infinite;
+            animation-name: ani;
+            animation-timing-function: linear;
+            
+        }
+        @keyframes ani{
+            0%{
+                transform: translateY(10px);
+            }
+            50%{
+                transform: translateY(300px)
+                scale(2.1);
+
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="class">
+<img src="burger1.png" height="200px"  width="300px"  alt="">
+</div>
+</body>
+</html>

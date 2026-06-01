@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        .right {
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .left {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .right>li,
+        a {
+            text-decoration: none;
+            list-style: none;
+            font-size: 20px;
+            padding: 10px;
+        }
+
+        .left>li {
+            list-style: none;
+            font-size: 20px;
+            padding: 10px;
+        }
+
+        .main {
+            display: flex;
+            justify-content: space-between;
+            height: 60px;
+            background-color: palevioletred;
+        }
+
+        input {
+            height: 30px;
+            width: 150px;
+            margin-top: 10px;
+        }
+        .bottom{
+            display: flex;
+            justify-content: space-evenly;
+            height: 60px;
+            background-color: pink;
+        }
+
+        .bottom>li {
+            text-decoration: none;
+            list-style: none;
+            padding: 10px;
+            
+        }
+        .bottom>li,a{
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="main">
+        <div>
+            <ul class="right">
+                <li><a href="">Categories</a></li>
+                <li><a href="">Brands</a></li>
+                <li><a href="">Luxe</a></li>
+                <li><a href="">Nykaa Fashion</a></li>
+            </ul>
+        </div>
+        <div class="left">
+            <input type="text">
+            <li>Vaishnavi</li>
+            <li>icon</li>
+        </div>
+    </nav>
+    <div class="top">
+        <ul class="bottom">
+            <li><a href="">Skin</a></li>
+            <li><a href="">Hair</a></li>
+            <li><a href="">Appliances</a></li>
+            <li><a href="">Makeup</a></li>
+            <li><a href="">Pop ups</a></li>
+            <li><a href="">Natural</a></li>
+            <li><a href="">Men</a></li>
+            <li><a href="">Womens</a></li>
+        </ul>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        .head {
+            margin-right: 20px;
+            margin-top: 10px;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            background-color: white;
+            height: 60px;
+        }
+
+        .right {
+            display: flex;
+
+        }
+
+        .right>li,
+        a {
+            list-style: none;
+            text-decoration: none;
+
+            font-size: 20px;
+        }
+
+        .main {
+            background-image: url(../architect.jpg);
+            background-size: cover;
+            height: 100vh;
+            width: 100%;
+            position: relative;
+        }
+
+        .li {
+            text-align: left;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        .cls1 {
+            grid-area: a1;
+        }
+
+        .cls2 {
+            grid-area: a2;
+        }
+
+        .cls3 {
+            grid-area: a3;
+        }
+
+        .cls4 {
+            grid-area: a4;
+        }
+
+        .cls5 {
+            grid-area: a5;
+        }
+
+        .cls6 {
+            grid-area: a6;
+        }
+
+        .cls7 {
+            grid-area: a7;
+        }
+
+        .cls8 {
+            grid-area: a8;
+        }
+
+        .container {
+            display: grid;
+            grid-template-areas:
+                'a1 a2 a3 a4'
+                'a5 a6 a7 a8'
+            ;
+            gap: 5px;
+
+        }
+
+        div>img {
+            height: 165px;
+            width: 220px;
+        }
+
+        @media (max-width:320px) {
+            .main {
+                background-image: url(../architect.jpg);
+                background-size: cover;
+                height: 100vh;
+                width: 100%;
+                position: relative;
+            }
+        }
+
+        .card1 {
+            height: 300px;
+            width: 200px;
+            border: 2px solid white;
+        }
+
+        .card2 {
+            height: 300px;
+            width: 200px;
+            border: 2px solid white;
+        }
+
+        .card3 {
+            height: 300px;
+            width: 200px;
+            border: 2px solid white;
+        }
+
+        .card4 {
+            height: 300px;
+            width: 200px;
+            border: 2px solid white;
+        }
+
+        .card {
+            display: flex;
+            justify-content: space-evenly;
+            width: 100%;
+        }
+
+        @media(max-width:768px) {
+            .main {
+                display: block;
+                width: 100%;
+            }
+
+        }
+
+        .tan {
+            position: absolute;
+            top: 60%;
+            left: 40%;
+            font-size: 20px;
+            color: black;
+        }
+
+        .br {
+            background-color: rgba(0, 0, 0, 0.603);
+            color: aliceblue;
+            padding: 10px;
+        }
+
+        .button:hover {
+            background-color: black;
+            color: aliceblue;
+
+        }
+
+        .button {
+            height: 40px;
+            width: 150px;
+        }
+
+        .box:hover {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .box {
+            height: 40px;
+            width: 150px;
+        }
+        .tech:hover {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .tech {
+            height: 40px;
+            width: 150px;
+        }
+        .hype:hover {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .hype {
+            height: 40px;
+            width: 150px;
+        }
+        .jolo:hover {
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .jolo {
+            height: 40px;
+            width: 150px;
+        }
+
+        .img {
+            height: 100vh;
+            width: 100%;
+            background-image: url(map.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav class="nav">
+
+
+
+
+        <div class="li">
+            <li><a href="">BR architects</a></li>
+        </div>
+
+        <ul class="right">
+
+            <li class="head"><a href="">Projects</a></li>
+            <li class="head"><a href="">About</a></li>
+            <li class="head"><a href="">Contact</a></li>
+        </ul>
+
+    </nav>
+    <div class="main">
+
+    </div><br><br>
+    <div class="tan">
+        <h1><span class="br">BR</span>Architects</h1>
+    </div>
+    <h2>Projects</h2>
+    <hr><br><br>
+
+
+    <div class="container">
+        <div class="cls1"><img src="summer.jpg" alt=""></div>
+        <div class="cls2"><img src="brick house.jpg" alt=""></div>
+        <div class="cls3"><img src="renovated house.jpg" alt=""></div>
+        <div class="cls4"><img src="barnhouse.jpg" alt=""></div>
+        <div class="cls5"><img src="summer house.jpg" alt=""></div>
+        <div class="cls6"><img src="brick h.jpg" alt=""></div>
+        <div class="cls7"><img src="renovated.jpg" alt=""></div>
+        <div class="cls8"><img src="barn h.jpg" alt=""></div>
+
+    </div><br>
+    <h2>About</h2>
+    <hr><br>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, alias. Eos voluptatum ab alias quae. Inventore
+        corporis earum ducimus odio reprehenderit minima a nostrum quas, cumque pariatur, ratione repellendus beatae
+        laboriosam assumenda non possimus at nulla mollitia perferendis recusandae natus fugit? Iure incidunt voluptates
+        dolor repellat ullam quae sit nam!</p><br>
+    <div class="card">
+        <div class="card1">
+            <img src="john.jpg" height="auto" width="100%" alt="">
+            <h1><b>John Doe</b></h1><br><br>
+            <h3>CEO & FOUNDER</h3><br>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio, similique?</p><br>
+            <button class="box">Contact</button>
+        </div>
+        <div class="card2">
+            <img src="jane.jpg" height="auto" width="100%" alt="">
+            <h1><b>Jane Doe</b></h1><br><br>
+            <h3>Architect</h3><br>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis, suscipit.</p><br>
+            <button class="tech">Contact</button>
+        </div>
+        <div class="card3">
+            <img src="mike.jpg" height="auto" width="100%" alt="">
+            <h1><b>Mike Ross</b></h1><br><br>
+            <h3>Architect</h3><br>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Explicabo, qui!</p><br>
+            <button class="hype">Contact</button>
+        </div>
+        <div class="card4">
+            <img src="dan.jpg" height="auto" width="100%" alt="">
+            <h1><b>Dan Star</b></h1><br><br>
+            <h3>Architect</h3><br>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit, laboriosam.</p><br>
+            <button class="jolo">Contact</button>
+        </div>
+    </div><br><br><br><br><br>
+    <h1>Contact</h1>
+    <hr><br><br>
+    <p>Lets get in touch and talk about your next project.</p><br>
+    <form action="">
+        <input type="name" style="width: 100%; padding: 15px;" placeholder="Name"><br><br>
+        <input type="email" style="width: 100%; padding: 15px;" placeholder="E-mail"><br><br>
+        <input type="subject" style="width: 100%; padding: 15px;" placeholder="Subject"><br><br>
+
+
+    </form>
+    <button class="button">send message</button><br><br>
+    <div class="img">
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .card1{
+            height: 300px;
+            width: 200px;
+            border: 2px solid blue;
+        }
+        .card2{
+            height: 300px;
+            width: 200px;
+            border: 2px solid blue;
+        }
+        .card3{
+            height: 300px;
+            width: 200px;
+            border: 2px solid blue;
+        }
+        .main{
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+        }
+        @media(max-width:768px){
+            .main{
+                display: block;
+                width: 100%;
+            }
+            .card1{
+                margin: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="card1">
+            <img src="summer house.jpg"  height="auto" width="100%" alt="">
+            <h1>summer house</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore incidunt minus, amet ipsam nostrum
+                doloribus.</p>
+        </div>
+        <div class="card2">
+            <img src="barnhouse.jpg"height="auto" width="100%"  alt="">
+            <h1>barn house</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate similique pariatur qui aliquid id.
+                Quasi.</p>
+        </div>
+        <div class="card3">
+            <img src="renovated house.jpg" height="auto" width="100%"  alt="">
+            <h1>re3novagted house</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet voluptatibus facere ad sunt commodi
+                aspernatur.</p>
+        </div>
+    </div>
+</body>
+
+</html>

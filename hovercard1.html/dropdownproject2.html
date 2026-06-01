@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        header {
+            display: flex;
+            height: 70px;
+            width: 100%;
+            justify-content: space-between;
+            background-color: pink;
+        }
+
+        ul,
+        a {
+            text-decoration: none;
+            list-style: none;
+        }
+
+        .main_ul {
+            display: flex;
+        }
+
+        .main_ul>li>a {
+            color: black;
+        }
+
+        .dropdown>li>a {
+            padding: 5px;
+            display: block;
+        }
+
+        .main_ul>li {
+            padding: 20px;
+            display: flex;
+        }
+
+
+        li>a:hover {
+            background-color: rgb(160, 20, 92);
+            color: black;
+        }
+
+        .dropdown {
+            display: none;
+            background-color: rgb(175, 23, 119);
+
+        }
+
+        .dropdown>li>a {
+            color: white;
+        }
+
+        .drop:hover .dropdown {
+            display: block;
+            position: absolute;
+            top: 9%;
+        }
+
+        .bg {
+            background-image: url(/beautyproduct.jpg);
+            background-size: cover;
+            height: 100vh;
+            width: 100%;
+            position: relative;
+        }
+
+        .right {
+            position: absolute;
+            top: 50%;
+            left: 30%;
+            font-size: 50px;
+            color: pink;
+
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .mega {
+            display: flex;
+            justify-content: space-evenly;
+            height: 200px;
+            width: 500px;
+            background-color: rgb(193, 18, 166);
+            position: absolute;
+            top: 100%;
+            display: none;
+        }
+
+        .megadrop {
+            position: relative;
+        }
+
+        .megadrop:hover .mega {
+            display: flex;
+        }
+
+        .mega>ul>li {
+            padding: 10px;
+        }
+        .mega>ul>li>a{
+            color: aliceblue;
+        }
+        .mega>ul:nth-child(even){
+            background-color: violet;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bg">
+        <header class="top">
+            <div class="logo">
+                <img src="nykaa-logo.png" height="100px" width="170px" alt="">
+            </div>
+            <ul class="main_ul">
+                <li><a href="">Makeup</a></li>
+                <li class="drop"><a href="">Skin</a>
+                    <ul class="dropdown">
+                        <li><a href="">Face Moisturizer</a></li>
+                        <li><a href="">Face Serum</a></li>
+                        <li><a href="">Face Wash</a></li>
+                        <li><a href="">Face Toner</a></li>
+                    </ul>
+                </li>
+
+                <li class="megadrop"><a href="">Hair</a>
+                    <div class=" mega">
+                        <ul>
+                            <li><a href="">Shampoo</a></li>
+                            <li><a href="">Conditioner</a></li>
+                            <li><a href="">Hair serum</a></li>
+                            <li><a href="">Hydraulic hair cream</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Hair cut cream</a></li>
+                            <li><a href="">Hair oil</a></li>
+                            <li><a href="">Rose merry oil</a></li>
+                            <li><a href="">Hair mask</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Hair curler</a></li>
+                            <li><a href="">Straightner</a></li>
+                            <li><a href="">Hair color</a></li>
+                            <li><a href="">Hair Comb</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="">Hair brush</a></li>
+                            <li><a href="">Dryer</a></li>
+                            <li><a href="">Hair extention</a></li>
+                            <li><a href="">Hair accessories</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a href="">Appliances</a></li>
+                <li><a href="">Bath & Body</a></li>
+                <li><a href="">Natural</a></li>
+                <li><a href="">Mom & Baby</a></li>
+            </ul>
+        </header>
+    </div>
+    <div class="right">
+        <h1>Best In Beauty</h1>
+        <p class="left">Skin Care Routine <br>upto 35% off</p>
+    </div>
+</body>
+
+</html>
